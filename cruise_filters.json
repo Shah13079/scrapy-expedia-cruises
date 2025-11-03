@@ -1,0 +1,22 @@
+{
+  "nights": {
+    "min": 3,
+    "max": 9
+  },
+  "departure_dates": {
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "destination_type": "All",
+  "cruise_lines": {
+    "carnival": false,
+    "celebrity": true,
+    "disney": false,
+    "holland_america": false,
+    "msc": false,
+    "norwegian": false,
+    "princess": false,
+    "royal_caribbean": false,
+    "virgin": false
+  }
+}
